@@ -1,10 +1,9 @@
-- 👋 Hi, I’m @deashehu23
-- 👀 I’m interested in bioinformatics
-- 🌱 I’m currently learning bioengineering
-- 💞️ I’m looking to collaborate on any interesting and cool project!
-- 📫 How to reach me deashehud@gmail.com
-- 😄 Pronouns: she/her
-- ⚡ Fun fact: i love being outdoors
+- Hi, I’m dea
+- I’m a bioengineer currently pursuing a masters in bioinformatics
+- I’m looking to collaborate on any interesting and cool project <3
+- How to reach me deashehud@gmail.com
+- Pronouns: she/her
+- Fun fact: i love reading and writing 
 
 <!---
 deashehu23/deashehu23 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
